@@ -1,0 +1,81 @@
+/* Sticky navigation bar with translucent frosted-glass backdrop */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.navbarInner {
+  height: 72px;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand identity */
+.navbarBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbarMonogram {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--on-surface);
+  transition: color 0.15s ease;
+}
+
+.navbarBrand:hover .navbarMonogram {
+  color: var(--primary);
+}
+
+/* Navigation links */
+.navbarRight {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbarLinks {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.navbarLink {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  transition: color 0.15s ease;
+}
+
+.navbarLink:hover {
+  color: var(--on-surface);
+}
+
+/* Responsive breakpoints */
+@media (min-width: 640px) {
+  .navbarSubbrand {
+    display: inline-block;
+  }
+}
+
+@media (min-width: 768px) {
+  .navbarInner {
+    padding: 0 5rem;
+  }
+
+  .navbarLinks {
+    gap: 2rem;
+  }
+}
