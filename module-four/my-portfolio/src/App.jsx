@@ -2,6 +2,7 @@ import Navbar from "./components/navbar.jsx";
 import "./App.css";
 import Hero from "./components/hero.jsx";
 import CardContainer from "./components/card-container.jsx";
+import Footer from "./components/footer.jsx";
 
 /**
  * Root portfolio layout combining the sticky navbar, main page sections,
@@ -15,6 +16,7 @@ function App() {
         <Hero />
         <CardContainer />
       </main>
+      <Footer />
     </div>
   );
 }
