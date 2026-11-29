@@ -1,0 +1,75 @@
+/* Section wrapper & centered container */
+.cardsSection {
+  width: 100%;
+  background-color: var(--surface-lowest);
+  padding: 5rem 0;
+  border-top: 1px solid var(--border-light);
+}
+
+.cardsSectionInner {
+  width: 100%;
+  max-width: var(--section-max);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Section header & metadata */
+.cardsSectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+}
+
+.cardsSectionTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 2.25rem;
+  letter-spacing: -0.015em;
+  color: var(--text-heading);
+}
+
+.cardsSectionArchive {
+  display: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-subtle);
+}
+
+/* Mobile-first single-column grid (expands to 2 and 3 columns on wider screens) */
+.cardsSectionGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 640px) {
+  .cardsSectionInner {
+    padding: 0 1.5rem;
+  }
+
+  .cardsSectionArchive {
+    display: inline-block;
+  }
+}
+
+@media (min-width: 768px) {
+  .cardsSectionTitle {
+    font-size: 2.25rem;
+    line-height: 2.75rem;
+    letter-spacing: -0.02em;
+  }
+
+  .cardsSectionGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cardsSectionGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
