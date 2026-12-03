@@ -1,0 +1,14 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 38px;
+  padding: 16px 18px;
+  background: #fff;
+  border: 1px solid rgba(36, 36, 36, 0.04);
+}
+@media (max-width: 767px) {
+  .stats {
+    margin-top: 28px;
+  }
+}

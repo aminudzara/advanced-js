@@ -1,0 +1,13 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.statValue {
+  color: var(--mp-orange);
+  font: 500 21px/1.2 var(--mp-serif);
+}
+.statLabel {
+  color: var(--mp-muted);
+  font-size: 10px;
+}
