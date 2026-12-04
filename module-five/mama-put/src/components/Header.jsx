@@ -1,8 +1,6 @@
 import styles from "./Header.module.css";
 
-function Header() {
-  const orderCount = 3;
-
+function Header({ orderCount }) {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>

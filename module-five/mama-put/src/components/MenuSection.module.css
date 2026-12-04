@@ -1,0 +1,41 @@
+.section {
+  padding: 62px 0 72px;
+  background: var(--mp-surface);
+}
+.heading {
+  text-align: center;
+  margin: 0 auto 34px;
+}
+.eyebrow {
+  color: var(--mp-orange);
+  background: #f7e9e1;
+}
+.title {
+  margin: 8px 0 10px;
+  font: 400 clamp(30px, 3.2vw, 44px)/1.12 var(--mp-serif);
+}
+.intro {
+  max-width: 560px;
+  margin: auto;
+  color: var(--mp-muted);
+  font-size: 13px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .section {
+    padding: 46px 0;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
