@@ -1,6 +1,6 @@
 import styles from "./Hero.module.css";
 import StatsContainer from "./StatsContainer";
-import heroImage from "../assets/hero.png";
+import heroImage from "../assets/hero-image.jpg";
 
 function Hero() {
   return (
@@ -38,6 +38,7 @@ function Hero() {
         {/* Hero image */}
         <div className={styles.visual}>
           <div className={styles.imageFrame}>
+            <span className={styles.badge}>Chef's Choice • Signature Dish</span>
             <img
               src={heroImage}
               className={styles.image}
