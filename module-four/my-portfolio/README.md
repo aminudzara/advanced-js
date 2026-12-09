@@ -1,16 +1,42 @@
-# React + Vite
+# Aminu Ahmadu Dzara — Portfolio Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive personal portfolio landing page for **Aminu Ahmadu Dzara**, showcasing work in **Software Engineering & Data Analytics**. Built with React, Vite, and CSS Modules.
 
-Currently, two official plugins are available:
+## Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Navbar** — Sticky top navigation bar with in-page links to Selected Projects and Contact.
+- **Hero** — Introductory section highlighting core focus areas with a call-to-action scrolling to the project showcase.
+- **Selected Projects** — Responsive card grid featuring featured projects with preview thumbnails, descriptions, and technology tags:
+  - **MedShift** (`HTML`, `CSS`, `JavaScript`) — Offline-ready clinical handoff tool.
+  - **Event Invite** (`HTML`, `CSS`) — Responsive event invitation layout with a styled RSVP form.
+  - **Public Health Coverage** (`Excel`, `PostgreSQL`, `Power BI`) — End-to-end healthcare coverage analytics dashboard.
+- **Footer** — Dynamic copyright notice and links to GitHub and LinkedIn.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- CSS Modules
+- ESLint
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18+ recommended) and npm
+
+### Run Locally
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the local URL printed in your terminal (typically `http://localhost:5173`).
