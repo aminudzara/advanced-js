@@ -3,6 +3,7 @@ import "./App.css";
 import Hero from "./components/Hero";
 import MenuSection from "./components/MenuSection";
 import { useState } from "react";
+import AboutSection from "./components/AboutSection";
 
 function App() {
   const [orderCount, setOrderCount] = useState(0);
@@ -17,6 +18,7 @@ function App() {
       <main className="app-main">
         <Hero />
         <MenuSection onAddToCart={handleAddToCart} />
+        <AboutSection />
       </main>
     </div>
   );
