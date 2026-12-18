@@ -2,6 +2,7 @@ import Header from "./components/Header";
 import "./App.css";
 import Hero from "./components/Hero";
 import MenuSection from "./components/MenuSection";
+import ExperienceSection from "./components/ExperienceSection";
 import { useState } from "react";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
       <main className="app-main">
         <Hero />
         <MenuSection onAddToCart={handleAddToCart} />
+        <ExperienceSection />
       </main>
     </div>
   );
