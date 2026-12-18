@@ -1,0 +1,116 @@
+.section {
+  padding: 64px 0;
+  background: var(--mp-cream);
+}
+.panel {
+  width: min(calc(100% - 48px), var(--mp-content-width));
+  margin: auto;
+  padding: clamp(24px, 4vw, 48px);
+  background: var(--mp-surface);
+  border-radius: 8px;
+}
+.heading {
+  margin-bottom: 24px;
+}
+.eyebrow {
+  color: var(--mp-orange);
+  background: #f7e9e1;
+}
+.title {
+  margin: 8px 0;
+  font: 400 clamp(30px, 3.2vw, 42px)/1.1 var(--mp-serif);
+}
+.intro {
+  max-width: 620px;
+  margin: 0;
+  color: var(--mp-muted);
+  font-size: 13px;
+}
+.details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.detail {
+  padding: 18px;
+  background: #fff;
+  border-radius: 4px;
+}
+.detailIcon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+  color: var(--mp-green);
+  background: #eaf2ed;
+  border-radius: 30%;
+}
+.detailLabel {
+  margin: 0 0 5px;
+  color: var(--mp-muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.detailValue {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+.detailSubtext {
+  margin: 5px 0 0;
+  color: var(--mp-muted);
+  font-size: 10px;
+}
+.callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 18px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 4px;
+}
+.calloutCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.calloutTitle {
+  margin: 0 0 4px;
+  font: 500 20px/1.2 var(--mp-serif);
+}
+.calloutText {
+  margin: 0;
+  color: var(--mp-muted);
+  font-size: 11px;
+}
+.calloutActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.calloutAction {
+  color: #fff;
+  background: #3c6e56;
+}
+@media (max-width: 767px) {
+  .section {
+    padding: 44px 0;
+  }
+  .panel {
+    width: calc(100% - 32px);
+    padding: 22px 16px;
+  }
+  .details {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .callout {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
